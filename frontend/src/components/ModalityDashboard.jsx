@@ -148,9 +148,8 @@ export default function ModalityDashboard({
     <div className="flex h-full w-full overflow-hidden bg-[#090b10]">
       {/* Left/Center Modality Workspace */}
       <div
-        className={`${
-          mobileTab === 'items' ? 'flex' : 'hidden'
-        } lg:flex flex-1 min-w-0 h-full flex-col overflow-hidden`}
+        className={`${mobileTab === 'items' ? 'flex' : 'hidden'
+          } lg:flex flex-1 min-w-0 h-full flex-col overflow-hidden`}
       >
         {/* Header + Modality Switcher Pills */}
         <div className="shrink-0 border-b border-[#232938] bg-[#0f1219]/90 px-5 py-3.5 space-y-3">
@@ -195,11 +194,10 @@ export default function ModalityDashboard({
                 <button
                   key={m.id}
                   onClick={() => onNavigateModality(m.id)}
-                  className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[11px] font-medium transition-colors ${
-                    active
-                      ? `${m.accentBg} ${m.accentText}`
-                      : 'border-[#232938] bg-[#151923] text-zinc-400 hover:text-zinc-200 hover:border-[#323a4f]'
-                  }`}
+                  className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[11px] font-medium transition-colors ${active
+                    ? `${m.accentBg} ${m.accentText}`
+                    : 'border-[#232938] bg-[#151923] text-zinc-400 hover:text-zinc-200 hover:border-[#323a4f]'
+                    }`}
                 >
                   <MIcon className="h-3 w-3" />
                   <span>{m.label}</span>
@@ -259,11 +257,10 @@ export default function ModalityDashboard({
               setDragActive(false)
             }}
             onDrop={handleDrop}
-            className={`rounded-xl border border-dashed p-4 transition-all ${
-              dragActive
-                ? 'border-blue-500 bg-blue-500/10'
-                : 'border-[#2b3346] bg-[#0f1219] hover:border-[#3b455e]'
-            }`}
+            className={`rounded-xl border border-dashed p-4 transition-all ${dragActive
+              ? 'border-blue-500 bg-blue-500/10'
+              : 'border-[#2b3346] bg-[#0f1219] hover:border-[#3b455e]'
+              }`}
           >
             <input
               ref={fileInputRef}
@@ -545,9 +542,8 @@ export default function ModalityDashboard({
 
       {/* Right Contextual Modality Q&A Panel */}
       <div
-        className={`${
-          mobileTab === 'chat' ? 'flex' : 'hidden'
-        } lg:flex w-full lg:w-[390px] xl:w-[440px] shrink-0 h-full flex-col overflow-hidden`}
+        className={`${mobileTab === 'chat' ? 'flex' : 'hidden'
+          } lg:flex w-full lg:w-[390px] xl:w-[440px] shrink-0 h-full flex-col overflow-hidden`}
       >
         <div className="lg:hidden flex items-center justify-between border-b border-[#232938] bg-[#0f1219] px-3 py-2">
           <span className="text-xs font-medium text-zinc-200">{mod.label} Assistant</span>

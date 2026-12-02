@@ -84,11 +84,10 @@ export default function Sidebar({
           if (isMobile) onCloseMobile()
         }}
         title={isCompact ? item.label : undefined}
-        className={`w-full flex items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors ${
-          isActive
-            ? 'bg-blue-500/15 text-blue-300 border border-blue-500/30'
-            : 'text-zinc-400 hover:bg-[#171c28] hover:text-zinc-100 border border-transparent'
-        } ${isCompact ? 'justify-center px-0 py-2' : ''}`}
+        className={`w-full flex items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors ${isActive
+          ? 'bg-blue-500/15 text-blue-300 border border-blue-500/30'
+          : 'text-zinc-400 hover:bg-[#171c28] hover:text-zinc-100 border border-transparent'
+          } ${isCompact ? 'justify-center px-0 py-2' : ''}`}
       >
         <div className="flex items-center gap-2.5 min-w-0">
           <Icon className={`h-4 w-4 shrink-0 ${isActive ? 'text-blue-400' : accentCls}`} />
@@ -206,9 +205,8 @@ export default function Sidebar({
           )}
 
           <div
-            className={`flex items-center ${
-              isCompact ? 'justify-center' : 'justify-between px-1'
-            } text-[10px] text-zinc-500`}
+            className={`flex items-center ${isCompact ? 'justify-center' : 'justify-between px-1'
+              } text-[10px] text-zinc-500`}
           >
             {!isCompact && <span>v{health?.version || '1.1.0'} • Local</span>}
             <button
@@ -231,9 +229,8 @@ export default function Sidebar({
   return (
     <>
       <aside
-        className={`hidden lg:block shrink-0 transition-all duration-200 ${
-          collapsed ? 'w-16' : 'w-60'
-        }`}
+        className={`hidden lg:block shrink-0 transition-all duration-200 ${collapsed ? 'w-16' : 'w-60'
+          }`}
       >
         {content(false)}
       </aside>
